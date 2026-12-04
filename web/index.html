@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusSlay — Anti-Burnout Calendar Defragmenter &amp; Deep-Work Scheduler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="desk-shell">
+    <header class="desk-header">
+      <div>
+        <div class="tag-row">
+          <span class="stag stag-coral">SLAY HACKS ($4,500) · ANTI-BURNOUT</span>
+          <span class="stag stag-teal">GO 1.22 INTERVAL DEFRAG</span>
+          <span class="stag">100% OFFLINE · ZERO CALENDAR PII</span>
+        </div>
+        <h1>FocusSlay</h1>
+        <p class="subtitle">
+          Defragments swiss-cheese meeting calendars by clustering movable syncs next to pinned anchors—unlocking 4+ hours of uninterrupted deep work with zero preachy coaching.
+        </p>
+      </div>
+      <div class="desk-kpis">
+        <div class="dk">
+          <span class="dkl">Deep Work Block</span>
+          <strong class="dkv teal" id="k-deep">—</strong>
+          <span class="dks" id="k-gain">before vs after</span>
+        </div>
+        <div class="dk">
+          <span class="dkl">Context Switches</span>
+          <strong class="dkv coral" id="k-sw">—</strong>
+          <span class="dks">broken focus gaps</span>
+        </div>
+        <div class="dk">
+          <span class="dkl">Pinned Anchors</span>
+          <strong class="dkv">2 / 2 LOCKED</strong>
+          <span class="dks">never moved</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="mode-bar" id="mode-bar">
+      <span class="mlbl">Choose Anti-Burnout Defrag Strategy:</span>
+      <div class="mbtns">
+        <button class="sbtn active" id="m-morning" data-edge="morning">Cluster Meetings Early → Afternoon Deep Work</button>
+        <button class="sbtn" id="m-afternoon" data-edge="afternoon">Cluster Meetings Late → Morning Deep Work</button>
+      </div>
+    </section>
+
+    <main class="desk-grid">
+      <section class="note-card" id="timeline-panel">
+        <div class="nhead">
+          <div>
+            <h2>Before (Swiss-Cheese) vs. After (FocusSlay Defragged)</h2>
+            <p class="hint">Coral sticky = movable sync · Dark ink = pinned anchor · Mint band = uninterrupted deep-work block</p>
+          </div>
+          <span class="mint-pill" id="gain-pill">+180 min Deep Work</span>
+        </div>
+        <div class="svg-wrap">
+          <svg id="cal-svg" viewBox="0 0 760 285" role="img" aria-label="Before and after calendar defragmentation"></svg>
+        </div>
+      </section>
+
+      <section class="note-card" id="moves-panel">
+        <div class="nhead">
+          <div>
+            <h2>Deterministic Reschedule Diff</h2>
+            <p class="hint">Exact slot moves computed offline by Go 1.22 in microseconds.</p>
+          </div>
+        </div>
+        <div id="moves-list" class="moves-list"></div>
+      </section>
+    </main>
+
+    <footer class="desk-footer">
+      <span>Engine: Go 1.22 Interval Defrag Solver (4/4 PASS) + Python FastAPI + SQLite WAL + TypeScript</span>
+      <span>Privacy: Runs 100% locally — zero Google/Outlook calendar tokens uploaded.</span>
+    </footer>
+  </div>
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>
